@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Энштейн67 | Нейросеть нового поколения</title>
+    <!-- Подключение CSS (раздельный файл) -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Шрифты Google Fonts для современного вида -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <!-- Иконки Font Awesome (для кнопки темы и отправки) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- Шапка с анимацией градиента -->
+        <header class="glass-header">
+            <div class="logo-area">
+                <div class="ai-icon">
+                    <i class="fas fa-brain"></i>
+                    <div class="pulse-ring"></div>
+                </div>
+                <div class="title-badge">
+                    <h1>Энштейн<span class="highlight">67</span></h1>
+                    <div class="status-dot">
+                        <span class="dot"></span> Активна
+                    </div>
+                </div>
+            </div>
+            <div class="header-actions">
+                <button id="themeToggle" class="icon-btn" aria-label="Сменить тему">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button id="clearChatBtn" class="icon-btn" aria-label="Очистить чат">
+                    <i class="fas fa-trash-alt"></i>
+                </button>
+            </div>
+        </header>
+
+        <!-- Основной блок чата с анимациями сообщений -->
+        <main class="chat-main">
+            <div class="messages-container" id="messagesContainer">
+                <div class="welcome-message">
+                    <div class="bot-avatar"><i class="fas fa-robot"></i></div>
+                    <div class="message-bubble bot-bubble">
+                        Приветствую, исследователь! 👋 Я <strong>Энштейн67</strong> — квантовая нейросеть. Задавай любые вопросы: от физики до философии. Мои алгоритмы готовы к диалогу!
+                    </div>
+                </div>
+            </div>
+            <!-- Индикатор печати (анимированный) -->
+            <div id="typingIndicator" class="typing-indicator hidden">
+                <div class="dot-typing"></div>
+                <span>Энштейн67 анализирует...</span>
+            </div>
+        </main>
+
+        <!-- Панель ввода сообщений -->
+        <footer class="input-panel">
+            <div class="input-wrapper">
+                <textarea id="userInput" placeholder="Напишите сообщение... Любые ответы гарантированы ✨" rows="1"></textarea>
+                <button id="sendBtn" class="send-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    <span class="btn-ripple"></span>
+                </button>
+            </div>
+            <div class="input-hint">
+                <i class="fas fa-microchip"></i> Нейросеть отвечает на любые темы
+            </div>
+        </footer>
+    </div>
+
+    <!-- Подключение JavaScript (раздельный файл) -->
+    <script src="script.js"></script>
+</body>
+</html>
